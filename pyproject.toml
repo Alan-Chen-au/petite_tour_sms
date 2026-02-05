@@ -1,0 +1,20 @@
+[project]
+name = "petite-tour-sms"
+version = "1.0.0"
+description = "SMS-only workflow for A Petite Tour with LangGraph"
+requires-python = ">=3.10"
+authors = [{name = "A Petite Tour", email = "info@apetitetour.com"}]
+
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain>=1.0.0",
+    "langchain-core>=0.3.0",
+    "langchain-mcp-adapters>=0.1.0",
+    "python-dotenv>=1.0.0",
+    # "httpx>=0.27.0",
+    "requests>=2.31.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
